@@ -1,0 +1,84 @@
+/* Phitany React Frontend — spacing, layout, radii, elevation, motion, breakpoints. */
+:root {
+  /* Spacing — 4px base */
+  --space-0: 0px;
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-30: 120px;
+
+  /* Layout */
+  --container-max: 1600px;
+  --container-wide: 1360px;
+  --container-content: 1100px;
+  --container-prose: 720px;
+  --gutter: clamp(20px, 6vw, 120px); /* @kind spacing */
+  --section-y: clamp(64px, 7.5vw, 120px); /* @kind spacing */
+  --section-y-sm: clamp(40px, 5vw, 72px); /* @kind spacing */
+  --grid-gap: clamp(16px, 2vw, 24px); /* @kind spacing */
+  --nav-height: 64px;
+  --nav-offset: 16px;
+
+  /* Breakpoints (reference only — CSS vars can't be used in @media).
+     Mobile-first: write base styles for phones, then min-width up.
+     sm 640 · md 768 · lg 1024 · xl 1280 · 2xl 1536 (Tailwind defaults). */
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1536px;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgb(18 18 18 / 0.06);
+  --shadow-sm: 0 4px 12px -4px rgb(18 18 18 / 0.12);
+  --shadow-md: 0 10px 20px rgb(18 18 18 / 0.12);
+  --shadow-lg: 0 24px 40px -12px rgb(18 18 18 / 0.28);
+  --shadow-xl: 0 40px 80px -30px rgb(18 18 18 / 0.45);
+  --shadow-nav: 0 10px 30px -18px rgb(0 0 0 / 0.35);
+
+  /* Blur */
+  --blur-sm: 4px; /* @kind other */
+  --blur-md: 16px; /* @kind other */
+  --blur-lg: 32px; /* @kind other */
+
+  /* Z-index */
+  --z-sticky: 20; /* @kind other */
+  --z-nav: 50; /* @kind other */
+  --z-overlay: 70; /* @kind other */
+  --z-dialog: 80; /* @kind other */
+  --z-toast: 90; /* @kind other */
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1); /* @kind other */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); /* @kind other */
+  --duration-fast: 150ms; /* @kind other */
+  --duration-base: 300ms; /* @kind other */
+  --duration-slow: 600ms; /* @kind other */
+  --duration-image: 900ms; /* @kind other */
+
+  /* Accessibility */
+  --touch-target: 44px;
+  --focus-width: 2px;
+  --focus-offset: 3px;
+}

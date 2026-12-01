@@ -1,0 +1,38 @@
+/* Phitany React Frontend — typography.
+   One versatile geometric sans for everything (references used Plus Jakarta Sans,
+   DM Sans and Inter); an optional display serif for editorial moments. */
+:root {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font-sans);
+  --font-serif: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Fluid display scale (mobile → desktop) */
+  --text-display: clamp(2.4rem, 1.4rem + 2.6vw, 3.5rem); /* @kind other */ /* 38 → 56 */
+  --text-h1: clamp(2.25rem, 1.35rem + 2.3vw, 3.25rem); /* @kind other */ /* 36 → 52 */
+  --text-h2: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem); /* @kind other */ /* 28 → 40 */
+  --text-h3: clamp(1.375rem, 1.1rem + 0.8vw, 1.75rem); /* @kind other */ /* 22 → 28 */
+  --text-h4: 1.25rem; /* @kind other */ /* 20 */
+  --text-lead: 1.125rem; /* @kind other */ /* 18 */
+  --text-body: 1rem; /* @kind other */ /* 16 */
+  --text-sm: 0.875rem; /* @kind other */ /* 14 — UI, buttons, labels */
+  --text-xs: 0.8125rem; /* @kind other */ /* 13 — chips, crumbs, meta */
+  --text-2xs: 0.75rem; /* @kind other */ /* 12 — captions, badges */
+  --text-3xs: 0.6875rem; /* @kind other */ /* 11 — eyebrows, counts */
+
+  --leading-tight: 1.1; /* @kind other */
+  --leading-heading: 1.18; /* @kind other */
+  --leading-snug: 1.375; /* @kind other */
+  --leading-body: 1.5; /* @kind other */
+  --leading-relaxed: 1.65; /* @kind other */
+
+  --tracking-display: -0.04em; /* @kind other */
+  --tracking-heading: -0.025em; /* @kind other */
+  --tracking-body: -0.01em; /* @kind other */
+  --tracking-eyebrow: 0.14em; /* @kind other */
+
+  --weight-regular: 400; /* @kind other */
+  --weight-medium: 500; /* @kind other */
+  --weight-semibold: 600; /* @kind other */
+  --weight-bold: 700; /* @kind other */
+}
